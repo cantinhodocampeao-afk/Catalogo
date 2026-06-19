@@ -95,15 +95,17 @@ header.scrolled .logo-h img{height:36px}
 }
 .hero-grass{position:absolute;bottom:0;left:0;right:0;height:5px;z-index:1;background:repeating-linear-gradient(90deg,var(--verde) 0 40px,var(--oro) 40px 80px);opacity:.6}
 .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;width:100%}
-.hero-txt{max-width:620px}
+.hero-txt{max-width:620px;display:flex;flex-direction:column;align-items:center;text-align:center}
 .hero .eyebrow{margin-bottom:22px}
 .hero h1{font-size:clamp(2.4rem,6vw,4.8rem);color:#fff;margin-bottom:20px;line-height:.96}
 .hero h1 .verde{color:var(--verde-claro)}
-.slogan{display:inline-block;margin:0 0 22px;font-family:var(--display);font-weight:800;font-style:italic;font-size:clamp(1.3rem,3vw,2.1rem);letter-spacing:.04em;line-height:1;background:linear-gradient(100deg,#caa24a 0%,#f6e27a 25%,#fff6cf 45%,#f6e27a 65%,#caa24a 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 1px 10px rgba(246,226,122,.35));animation:slogan-shine 4.5s linear infinite}
+.slogan-h1{font-family:var(--display);font-weight:800;font-style:italic;font-size:clamp(2.8rem,7vw,5.6rem);letter-spacing:.02em;line-height:.95;margin:0 0 14px;text-align:center;background:linear-gradient(100deg,#caa24a 0%,#f6e27a 25%,#fff6cf 45%,#f6e27a 65%,#caa24a 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 2px 18px rgba(246,226,122,.4));animation:slogan-shine 4.5s linear infinite}
 @keyframes slogan-shine{to{background-position:-220% center}}
-@media(prefers-reduced-motion:reduce){.slogan{animation:none}}
+.hero-sub-title{font-family:var(--cond);font-weight:600;font-size:clamp(1rem,2.2vw,1.5rem);letter-spacing:.14em;text-transform:uppercase;color:#fff;text-align:center;margin:0 0 22px}
+.hero-sub-title .verde{color:var(--verde-claro)}
+@media(prefers-reduced-motion:reduce){.slogan-h1{animation:none}}
 .hero p.sub{font-family:var(--sans);font-size:clamp(1.02rem,1.6vw,1.25rem);max-width:52ch;margin-bottom:32px;color:var(--gris);font-weight:300}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
 .hero-leagues{display:flex;flex-wrap:wrap;gap:10px}
 .league-chip{font-family:var(--cond);font-size:.95rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--blanco);padding:.38em 1em;border:1px solid var(--linea);border-radius:100px;background:rgba(255,255,255,.03);transition:.3s;display:inline-flex;align-items:center;gap:.5em;cursor:pointer}
 .league-chip::before{content:"●";color:var(--verde-claro);font-size:.6em}
@@ -401,8 +403,8 @@ footer h5{font-family:var(--cond);color:#fff;font-size:.95rem;letter-spacing:.14
   <div class="wrap hero-inner">
     <div class="hero-txt">
       <span class="eyebrow">Camisetas de futebol • Búzios</span>
-      <h1>VISTA AS CORES<br>DO SEU <span class="verde">CAMPEÃO</span></h1>
-      <p class="slogan">Vista sua paixão</p>
+      <h1 class="slogan-h1">VISTA SUA PAIXÃO</h1>
+      <p class="hero-sub-title">VISTA AS CORES DO SEU <span class="verde">CAMPEÃO</span></p>
       <p class="sub">Mais de mil modelos: do <b style="color:#fff;font-weight:600">Brasileirão</b> às grandes ligas da Europa e todas as <b style="color:#fff;font-weight:600">Seleções</b>. Temporada atual, retrô e versão jogador. Escolha, toque e finalize pelo WhatsApp.</p>
       <div class="hero-cta">
         <a class="btn btn-w" href="#catalogo">Ver catálogo</a>
